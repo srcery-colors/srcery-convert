@@ -7,6 +7,10 @@
       "description": "No CI here, so never automerge",
       "matchPackageNames": ["*"],
       "automerge": false
+    },
+    {
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "automerge": false
     }
   ]
 }
